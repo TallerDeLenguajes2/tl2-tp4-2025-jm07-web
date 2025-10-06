@@ -1,0 +1,6 @@
+@tl2_tp4_2025_jm07_web_HostAddress = http://localhost:5212
+
+GET {{tl2_tp4_2025_jm07_web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

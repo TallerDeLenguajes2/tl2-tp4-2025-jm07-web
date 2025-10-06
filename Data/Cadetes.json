@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Carlos Gómez",
+    "Direccion": "San Martín 101",
+    "Telefono": "1133445566"
+  },
+  {
+    "Id": 2,
+    "Nombre": "Laura Fernández",
+    "Direccion": "Rivadavia 222",
+    "Telefono": "1166778899"
+  },
+  {
+    "Id": 3,
+    "Nombre": "Carlos García",
+    "Direccion": "Larrea 2500",
+    "Telefono": "1534353333"
+  }
+]

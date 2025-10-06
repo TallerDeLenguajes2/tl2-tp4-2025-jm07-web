@@ -1,0 +1,77 @@
+[
+  {
+    "Numero": 1,
+    "Observacion": "Sin mayonesa",
+    "Cliente": {
+      "Nombre": "Juan Perez",
+      "Direccion": "Av. Siempre Viva 123",
+      "Telefono": "1122334455",
+      "DatosReferenciaDireccion": "Departamento B, 2do piso"
+    },
+    "Estado": 0,
+    "CadeteAsignado": null
+  },
+  {
+    "Numero": 2,
+    "Observacion": "Entrega rapida",
+    "Cliente": {
+      "Nombre": "Maria Lopez",
+      "Direccion": "Calle Falsa 456",
+      "Telefono": "1199887766",
+      "DatosReferenciaDireccion": "Casa con porton verde"
+    },
+    "Estado": 1,
+    "CadeteAsignado": {
+      "Id": 1,
+      "Nombre": "Carlos Gomez",
+      "Direccion": "San Martin 101",
+      "Telefono": "1133445566"
+    }
+  },
+  {
+    "Numero": 3,
+    "Observacion": "Agregar cubiertos",
+    "Cliente": {
+      "Nombre": "Pedro Sanchez",
+      "Direccion": "Belgrano 789",
+      "Telefono": "1177554433",
+      "DatosReferenciaDireccion": "Frente a la plaza"
+    },
+    "Estado": 2,
+    "CadeteAsignado": {
+      "Id": 2,
+      "Nombre": "Laura Fernandez",
+      "Direccion": "Rivadavia 222",
+      "Telefono": "1166778899"
+    }
+  },
+  {
+    "Numero": 4,
+    "Observacion": "Cancelar pedido por demora",
+    "Cliente": {
+      "Nombre": "Ana Torres",
+      "Direccion": "Mitre 321",
+      "Telefono": "1144556677",
+      "DatosReferenciaDireccion": "Timbre roto, llamar al celular"
+    },
+    "Estado": 3,
+    "CadeteAsignado": null
+  },
+  {
+    "Numero": 5,
+    "Observacion": "-----",
+    "Cliente": {
+      "Nombre": "Sol Perez",
+      "Direccion": "Crisostomo 144",
+      "Telefono": "111-111-111",
+      "DatosReferenciaDireccion": "Casa esquina, porton verde"
+    },
+    "Estado": 2,
+    "CadeteAsignado": {
+      "Id": 3,
+      "Nombre": "Carlos Garc\u00EDa",
+      "Direccion": "Larrea 2500",
+      "Telefono": "1534353333"
+    }
+  }
+]
