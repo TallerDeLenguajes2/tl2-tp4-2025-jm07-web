@@ -56,22 +56,5 @@
     },
     "Estado": 3,
     "CadeteAsignado": null
-  },
-  {
-    "Numero": 5,
-    "Observacion": "-----",
-    "Cliente": {
-      "Nombre": "Sol Perez",
-      "Direccion": "Crisostomo 144",
-      "Telefono": "111-111-111",
-      "DatosReferenciaDireccion": "Casa esquina, porton verde"
-    },
-    "Estado": 2,
-    "CadeteAsignado": {
-      "Id": 3,
-      "Nombre": "Carlos Garc\u00EDa",
-      "Direccion": "Larrea 2500",
-      "Telefono": "1534353333"
-    }
   }
 ]

@@ -22,10 +22,8 @@ public class Cadeteria
     //Métodos
     public Pedido DarDeAltaPedido(Pedido p)
     {
-        var ped = new Pedido(p);
-        ListadoPedidos.Add(ped);
-        AccesoADatosJSON.GuardarPedidos(ListadoPedidos);
-        return ped;
+        ListadoPedidos.Add(p);
+        return p;
     }
 
     public bool AsignarCadeteAPedido(int idCadete, int idPedido)
@@ -44,8 +42,6 @@ public class Cadeteria
             ped.Estado = 1; //Estado igual a En Camino
         }
 
-        AccesoADatosJSON.GuardarPedidos(ListadoPedidos);
-
         return true;
     }
 
@@ -60,7 +56,7 @@ public class Cadeteria
         if (ped.Estado != 3 && ped.Estado != 2) //Distinto de Cancelado y Entregado
         {
             ped.Estado = nuevoEstado;
-            AccesoADatosJSON.GuardarPedidos(ListadoPedidos);
+
             return true;
         }
         return false;
@@ -107,9 +103,7 @@ public class Cadeteria
 
         ped.CadeteAsignado = cadDestino;
         ped.Estado = 1; //En Camino
-
-        AccesoADatosJSON.GuardarPedidos(ListadoPedidos);
-
+        
         return true;
     }
 
